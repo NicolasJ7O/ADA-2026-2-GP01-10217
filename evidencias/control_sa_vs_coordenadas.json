@@ -1,0 +1,1326 @@
+{
+  "case": "control_sa_vs_coordenadas",
+  "backend": "real",
+  "fast_mode": true,
+  "seed": 1,
+  "budget_parejo": 144,
+  "ganador_en_100_busqueda": "coordenadas",
+  "coordenadas": {
+    "duracion_s": 720.7909811180002,
+    "result": {
+      "best_config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "best_precision_sample": 0.5,
+      "steps": [
+        {
+          "pasada": 0,
+          "ranura": "rol",
+          "mejor_local": 0.25,
+          "mejor_global": 0.25,
+          "queries": 32
+        },
+        {
+          "pasada": 0,
+          "ranura": "estrategia",
+          "mejor_local": 0.25,
+          "mejor_global": 0.25,
+          "queries": 60
+        },
+        {
+          "pasada": 0,
+          "ranura": "formato",
+          "mejor_local": 0.25,
+          "mejor_global": 0.25,
+          "queries": 88
+        },
+        {
+          "pasada": 0,
+          "ranura": "estilo",
+          "mejor_local": 0.5,
+          "mejor_global": 0.5,
+          "queries": 116
+        },
+        {
+          "pasada": 0,
+          "ranura": "cierre",
+          "mejor_local": 0.5,
+          "mejor_global": 0.5,
+          "queries": 144
+        }
+      ],
+      "queries_accounted": 144,
+      "cota_teorica": 144
+    },
+    "evaluacion_real_100": {
+      "precision_real": 0.16,
+      "n_instancias": 100,
+      "fallos": 84,
+      "duracion_s": 170.26171785199995,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    }
+  },
+  "sa": {
+    "duracion_s": 727.177916616,
+    "result": {
+      "best_config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "best_precision_sample": 0.25,
+      "trace": [
+        {
+          "step": 0,
+          "temperatura": 0.5,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 8
+        },
+        {
+          "step": 1,
+          "temperatura": 0.48,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 12
+        },
+        {
+          "step": 2,
+          "temperatura": 0.4608,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 16
+        },
+        {
+          "step": 3,
+          "temperatura": 0.44236799999999993,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 20
+        },
+        {
+          "step": 4,
+          "temperatura": 0.42467327999999993,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 24
+        },
+        {
+          "step": 5,
+          "temperatura": 0.40768634879999993,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 28
+        },
+        {
+          "step": 6,
+          "temperatura": 0.3913788948479999,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 32
+        },
+        {
+          "step": 7,
+          "temperatura": 0.3757237390540799,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 36
+        },
+        {
+          "step": 8,
+          "temperatura": 0.3606947894919167,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 40
+        },
+        {
+          "step": 9,
+          "temperatura": 0.34626699791224,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 44
+        },
+        {
+          "step": 10,
+          "temperatura": 0.3324163179957504,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 48
+        },
+        {
+          "step": 11,
+          "temperatura": 0.3191196652759204,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 52
+        },
+        {
+          "step": 12,
+          "temperatura": 0.30635487866488353,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 56
+        },
+        {
+          "step": 13,
+          "temperatura": 0.2941006835182882,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 60
+        },
+        {
+          "step": 14,
+          "temperatura": 0.28233665617755666,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.0,
+          "queries": 64
+        },
+        {
+          "step": 15,
+          "temperatura": 0.2710431899304544,
+          "delta": 0.25,
+          "aceptado": true,
+          "score_actual": 0.25,
+          "mejor": 0.25,
+          "queries": 68
+        },
+        {
+          "step": 16,
+          "temperatura": 0.2602014623332362,
+          "delta": -0.25,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 72
+        },
+        {
+          "step": 17,
+          "temperatura": 0.24979340383990672,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 76
+        },
+        {
+          "step": 18,
+          "temperatura": 0.23980166768631045,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 80
+        },
+        {
+          "step": 19,
+          "temperatura": 0.23020960097885804,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 84
+        },
+        {
+          "step": 20,
+          "temperatura": 0.2210012169397037,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 88
+        },
+        {
+          "step": 21,
+          "temperatura": 0.21216116826211553,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 92
+        },
+        {
+          "step": 22,
+          "temperatura": 0.2036747215316309,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 96
+        },
+        {
+          "step": 23,
+          "temperatura": 0.19552773267036566,
+          "delta": 0.25,
+          "aceptado": true,
+          "score_actual": 0.25,
+          "mejor": 0.25,
+          "queries": 100
+        },
+        {
+          "step": 24,
+          "temperatura": 0.18770662336355104,
+          "delta": -0.25,
+          "aceptado": false,
+          "score_actual": 0.25,
+          "mejor": 0.25,
+          "queries": 104
+        },
+        {
+          "step": 25,
+          "temperatura": 0.180198358429009,
+          "delta": -0.25,
+          "aceptado": false,
+          "score_actual": 0.25,
+          "mejor": 0.25,
+          "queries": 108
+        },
+        {
+          "step": 26,
+          "temperatura": 0.17299042409184862,
+          "delta": -0.25,
+          "aceptado": false,
+          "score_actual": 0.25,
+          "mejor": 0.25,
+          "queries": 112
+        },
+        {
+          "step": 27,
+          "temperatura": 0.16607080712817468,
+          "delta": -0.25,
+          "aceptado": false,
+          "score_actual": 0.25,
+          "mejor": 0.25,
+          "queries": 116
+        },
+        {
+          "step": 28,
+          "temperatura": 0.1594279748430477,
+          "delta": -0.25,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 120
+        },
+        {
+          "step": 29,
+          "temperatura": 0.15305085584932576,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 124
+        },
+        {
+          "step": 30,
+          "temperatura": 0.14692882161535273,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 128
+        },
+        {
+          "step": 31,
+          "temperatura": 0.14105166875073863,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 132
+        },
+        {
+          "step": 32,
+          "temperatura": 0.13540960200070906,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 136
+        },
+        {
+          "step": 33,
+          "temperatura": 0.1299932179206807,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 140
+        },
+        {
+          "step": 34,
+          "temperatura": 0.12479348920385347,
+          "delta": 0.0,
+          "aceptado": true,
+          "score_actual": 0.0,
+          "mejor": 0.25,
+          "queries": 144
+        }
+      ],
+      "queries_accounted": 144,
+      "cota_teorica": 144
+    },
+    "evaluacion_real_100": {
+      "precision_real": 0.09,
+      "n_instancias": 100,
+      "fallos": 91,
+      "duracion_s": 169.84786660100008,
+      "config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    }
+  },
+  "trace_coord_tail": [
+    {
+      "tag": "coord_cand_p0_estrategia_4",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 12.40699954899992,
+      "queries_accounted": 48,
+      "queries_unique_pairs": 48,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 4,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estrategia_5",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 15.277519942000254,
+      "queries_accounted": 52,
+      "queries_unique_pairs": 52,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 5,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estrategia_6",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 21.16833978600016,
+      "queries_accounted": 56,
+      "queries_unique_pairs": 56,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 6,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estrategia_7",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.91836067799977,
+      "queries_accounted": 60,
+      "queries_unique_pairs": 60,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 7,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_formato_1",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.328128720000223,
+      "queries_accounted": 64,
+      "queries_unique_pairs": 64,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 1,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_formato_2",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.38613556900009,
+      "queries_accounted": 68,
+      "queries_unique_pairs": 68,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 2,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_formato_3",
+      "precision": 0.25,
+      "n": 4,
+      "fallos": 3,
+      "duracion_s": 23.031748740999774,
+      "queries_accounted": 72,
+      "queries_unique_pairs": 72,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 3,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_formato_4",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 17.737089542000376,
+      "queries_accounted": 76,
+      "queries_unique_pairs": 76,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 4,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_formato_5",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.981411895000292,
+      "queries_accounted": 80,
+      "queries_unique_pairs": 80,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 5,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_formato_6",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.63737312100011,
+      "queries_accounted": 84,
+      "queries_unique_pairs": 84,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 6,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_formato_7",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 23.202641845000016,
+      "queries_accounted": 88,
+      "queries_unique_pairs": 88,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 7,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estilo_0",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 18.93260100999987,
+      "queries_accounted": 92,
+      "queries_unique_pairs": 92,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 0,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estilo_1",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 16.34060499799989,
+      "queries_accounted": 96,
+      "queries_unique_pairs": 96,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 1,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estilo_2",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 19.108738543000072,
+      "queries_accounted": 100,
+      "queries_unique_pairs": 100,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 2,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estilo_3",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 15.557399457999963,
+      "queries_accounted": 104,
+      "queries_unique_pairs": 104,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 3,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estilo_4",
+      "precision": 0.5,
+      "n": 4,
+      "fallos": 2,
+      "duracion_s": 14.325990621999608,
+      "queries_accounted": 108,
+      "queries_unique_pairs": 108,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estilo_5",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 23.155281541000022,
+      "queries_accounted": 112,
+      "queries_unique_pairs": 112,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 5,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_estilo_7",
+      "precision": 0.5,
+      "n": 4,
+      "fallos": 2,
+      "duracion_s": 23.270280630999878,
+      "queries_accounted": 116,
+      "queries_unique_pairs": 116,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_cierre_0",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 23.347678866000024,
+      "queries_accounted": 120,
+      "queries_unique_pairs": 120,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 0,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_cierre_1",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.380569748000198,
+      "queries_accounted": 124,
+      "queries_unique_pairs": 124,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_cierre_2",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.64244302599991,
+      "queries_accounted": 128,
+      "queries_unique_pairs": 128,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 2,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_cierre_4",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.695832584000073,
+      "queries_accounted": 132,
+      "queries_unique_pairs": 132,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 4,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_cierre_5",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.793004108999867,
+      "queries_accounted": 136,
+      "queries_unique_pairs": 136,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 5,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_cierre_6",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 21.891536349000035,
+      "queries_accounted": 140,
+      "queries_unique_pairs": 140,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 6,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "coord_cand_p0_cierre_7",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 17.735189010999875,
+      "queries_accounted": 144,
+      "queries_unique_pairs": 144,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 7,
+        "temperatura": 0.0
+      }
+    }
+  ],
+  "trace_sa_tail": [
+    {
+      "tag": "sa_step_10",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 20.542852896000113,
+      "queries_accounted": 48,
+      "queries_unique_pairs": 44,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_11",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.70493808900028,
+      "queries_accounted": 52,
+      "queries_unique_pairs": 48,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 4,
+        "cierre": 0,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_12",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 23.372060231999967,
+      "queries_accounted": 56,
+      "queries_unique_pairs": 52,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 3,
+        "cierre": 0,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_13",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.661107291000008,
+      "queries_accounted": 60,
+      "queries_unique_pairs": 56,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 0,
+        "cierre": 0,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_14",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.754729063000013,
+      "queries_accounted": 64,
+      "queries_unique_pairs": 60,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 0,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_15",
+      "precision": 0.25,
+      "n": 4,
+      "fallos": 3,
+      "duracion_s": 22.055706910000026,
+      "queries_accounted": 68,
+      "queries_unique_pairs": 64,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_16",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.52891522400023,
+      "queries_accounted": 72,
+      "queries_unique_pairs": 68,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 1,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 5,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_17",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 19.24244631800002,
+      "queries_accounted": 76,
+      "queries_unique_pairs": 72,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 7,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 5,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_18",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 16.737803036999594,
+      "queries_accounted": 80,
+      "queries_unique_pairs": 76,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 7,
+        "formato": 6,
+        "estilo": 7,
+        "cierre": 5,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_19",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.429919511999742,
+      "queries_accounted": 84,
+      "queries_unique_pairs": 80,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 7,
+        "formato": 6,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_20",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.0081488980004,
+      "queries_accounted": 88,
+      "queries_unique_pairs": 84,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 0,
+        "estrategia": 4,
+        "formato": 6,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_21",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.64743658799989,
+      "queries_accounted": 92,
+      "queries_unique_pairs": 88,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 4,
+        "formato": 6,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_22",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.678814658000192,
+      "queries_accounted": 96,
+      "queries_unique_pairs": 92,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 4,
+        "formato": 6,
+        "estilo": 7,
+        "cierre": 6,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_23",
+      "precision": 0.25,
+      "n": 4,
+      "fallos": 3,
+      "duracion_s": 22.558590068000285,
+      "queries_accounted": 100,
+      "queries_unique_pairs": 96,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 4,
+        "formato": 6,
+        "estilo": 7,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_24",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 21.87019522699984,
+      "queries_accounted": 104,
+      "queries_unique_pairs": 100,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 4,
+        "formato": 4,
+        "estilo": 7,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_25",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.36425745500037,
+      "queries_accounted": 108,
+      "queries_unique_pairs": 104,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 4,
+        "formato": 6,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_26",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.921295154999825,
+      "queries_accounted": 112,
+      "queries_unique_pairs": 108,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 7,
+        "estrategia": 4,
+        "formato": 6,
+        "estilo": 7,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_27",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 8.123399993564817e-05,
+      "queries_accounted": 116,
+      "queries_unique_pairs": 108,
+      "queries_new_unique": 0,
+      "config": {
+        "rol": 5,
+        "estrategia": 4,
+        "formato": 6,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_28",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.58621829699996,
+      "queries_accounted": 120,
+      "queries_unique_pairs": 112,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 4,
+        "formato": 5,
+        "estilo": 7,
+        "cierre": 3,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_29",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.11753276499985,
+      "queries_accounted": 124,
+      "queries_unique_pairs": 116,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 4,
+        "formato": 5,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_30",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.74847448499986,
+      "queries_accounted": 128,
+      "queries_unique_pairs": 120,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 6,
+        "formato": 5,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_31",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 23.17378659499991,
+      "queries_accounted": 132,
+      "queries_unique_pairs": 124,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 5,
+        "estrategia": 6,
+        "formato": 7,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_32",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 23.22908567000013,
+      "queries_accounted": 136,
+      "queries_unique_pairs": 128,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 7,
+        "estrategia": 6,
+        "formato": 7,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_33",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 23.011587235000206,
+      "queries_accounted": 140,
+      "queries_unique_pairs": 132,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 4,
+        "estrategia": 6,
+        "formato": 7,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      }
+    },
+    {
+      "tag": "sa_step_34",
+      "precision": 0.0,
+      "n": 4,
+      "fallos": 4,
+      "duracion_s": 22.307399239999995,
+      "queries_accounted": 144,
+      "queries_unique_pairs": 136,
+      "queries_new_unique": 4,
+      "config": {
+        "rol": 4,
+        "estrategia": 6,
+        "formato": 7,
+        "estilo": 7,
+        "cierre": 6,
+        "temperatura": 0.0
+      }
+    }
+  ]
+}
